@@ -178,7 +178,7 @@ nav ul {
 .carousel{
   width: 90%;
   display: flex;
-  overflow-x: scroll;
+  overflow-x: hidden;
   touch-action: pan-y;
 }
 .carousel {
