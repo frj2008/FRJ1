@@ -179,6 +179,7 @@ nav ul {
   width: 90%;
   display: flex;
   overflow-x: scroll;
+  touch-action: pan-y;
 }
 .carousel {
   -webkit-mask-image: linear-gradient(
